@@ -1,0 +1,15 @@
+# Kompajlirani fajlovi i folderi
+obj/
+bin/
+*.o
+*.a
+*.so
+*.exe
+*.out
+*.txt
+*.AppImage
+
+# Podešavanja editora i privremeni fajlovi
+.vscode/
+*.swp
+*~
