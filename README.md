@@ -90,7 +90,7 @@ make
 ### Running the Portable AppImage (Linux)
 Download the `.AppImage` file from the [Releases](../../releases) page, make it executable, and run it:
 ```bash
-chmod +x msgdlgtest-x86_64.AppImage
+chmod +x MsgDemo-x86_64.AppImage
 ./MsgDemo-x86_64.AppImage
 ```
 
