@@ -25,7 +25,7 @@ Download the `.AppImage` file from the [Releases](../../../releases) page, make 
 
 ```bash
 chmod +x MsgDemo-x86_64.AppImage
-./msgdlgtest-x86_64.AppImage
+./MsgDemo-x86_64.AppImage
 ```
 
 ## License
