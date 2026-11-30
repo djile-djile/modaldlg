@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT
 #
-# Build configuration for [Naziv Projekta]
+# Build configuration for modaldlg
 # Tested environment:
 #   OS:       Fedora 45 (Linux)
 #   Compiler: g++ (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)
