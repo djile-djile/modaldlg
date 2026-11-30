@@ -71,6 +71,7 @@ void MyFrame::ShowDialogs()
 ### Prerequisites
 * **C++ Compiler** (`g++` with C++11 or newer)
 * **wxWidgets** development libraries (e.g., `wxGTK-devel` on Fedora/RHEL or `libwxgtk3.2-dev` on Debian/Ubuntu)
+* **gtk-3.0** (installed gtk3-devel)
 * **`xxd`** (usually included with `vim-common` or `xxd` package)
 * **`make`**
 
@@ -79,6 +80,13 @@ void MyFrame::ShowDialogs()
 make
 ```
 This will convert the images in `res/` using `xxd` and compile the object files into `obj/`, ready to be linked into your own wxWidgets projects.
+
+### Compiling using a terminal
+To avoid "res_" in the image name, first go into the "res" folder or use cd in "modaldlg" folder, as in the example:
+user@host:~/modaldlg$ (cd res && xxd -i image.png) > include/image_data.h
+
+Add `pkg-config --cflags gtk+-3.0` to the compile command:
+user@host:~/modaldlg$ g++ -c src/msgdlg.cpp -Iinclude `wx-config --cxxflags` `pkg-config --cflags gtk+-3.0` -o obj/msgdlg.o
 
 ### Build the Demo Application
 ```bash
