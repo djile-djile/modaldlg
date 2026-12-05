@@ -83,12 +83,16 @@ This will convert the images in `res/` using `xxd` and compile the object files 
 
 ### Compiling using a terminal
 To avoid "res_" in the image name "wxMemoryInputStream mis(res_image_png, res_image_png_len);", first go into the "res" folder or use cd in "modaldlg" folder, as in the example:<br>
-user@host:~/modaldlg$ (cd res && xxd -i image.png) > include/image_data.h<br>
+```bash
+(cd res && xxd -i image.png) > include/image_data.h
+```
 Now you can write:<br>
-wxMemoryInputStream mis(image_png, image_png_len);<br>
+wxMemoryInputStream mis(image_png, image_png_len);
 
 Add `pkg-config --cflags gtk+-3.0` to the compile command:<br>
-user@host:~/modaldlg$ g++ -c src/msgdlg.cpp -Iinclude `wx-config --cxxflags` `pkg-config --cflags gtk+-3.0` -o obj/msgdlg.o<br>
+```bash
+g++ -c src/msgdlg.cpp -Iinclude `wx-config --cxxflags` `pkg-config --cflags gtk+-3.0` -o obj/msgdlg.o
+```
 Don't forget to create an "obj" directory before compiling.<br>
 
 ### Build the Demo Application
