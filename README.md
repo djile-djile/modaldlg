@@ -63,6 +63,7 @@ void MyFrame::ShowDialogs()
     }
 }
 ```
+The source code of the demo application (msgdlgtest/src/msgdlgtest.cpp) provides an example of how to use each of the eight dialogs.
 
 ---
 
